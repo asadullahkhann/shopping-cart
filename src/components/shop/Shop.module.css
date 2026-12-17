@@ -1,0 +1,165 @@
+.state, .emptyCart {
+  flex-grow: 1;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyCart {
+  flex-direction: column;
+  gap: 8px;
+}
+
+.emptyCart p {
+  font-size: 1.5rem;
+}
+
+.shop {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: 16px;
+  padding: 8px;
+  flex-grow: 1;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  border: 1px solid #f5f5f5;
+  border-radius: 10px;
+}
+
+.card label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.875rem;
+}
+
+.quantityInputWrapper {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.quantityInputWrapper .btn {
+  border: 1px solid rgba(0, 0, 0, 0.19);
+  font-size: 1rem;
+  padding: 2px;
+}
+
+.quantityInputWrapper input {
+  width: 100%;
+  padding: 2px 4px;
+  border: 1px solid rgba(0, 0, 0, 0.19);
+  text-align: center;
+  outline: none;
+  border-radius: 2px;
+  font-size: 1rem;
+}
+
+.quantityInputWrapper input:focus {
+  outline: none;
+  border-color: #ffd814;
+}
+
+.editQuantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #ffd814;
+  padding: 8px;
+  border-radius: 2px;
+}
+
+.editQuantity .btn {
+  font-size: 1.25rem;
+}
+
+.editQuantity .btn:active, .quantityInputWrapper > .btn:active {
+  background-color: rgba(51, 181, 229, 0.25);
+}
+
+.btn {
+  border: none;
+  border-radius: 2px;
+  background-color: transparent;
+}
+
+.btn:hover {
+  cursor: pointer;
+}
+
+.btn.primary {
+  background-color: #ffd814;
+  padding: 8px;
+  margin-top: 8px;
+}
+
+.btn.primary:hover {
+  background-color: #ffce12;
+}
+
+div.detailsWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+.row:first-child {
+  gap: 8px;
+}
+
+.imageContainer {
+  background-color: rgba(0, 0, 0, 0.03);
+  padding: 8px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.imageContainer img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.card h2 {
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+
+@media (min-width: 768px ) {
+  .imageContainer img {
+    width: 150px;
+    height: 150px;
+  }
+  .shop {
+    grid-template-columns: repeat(2, 1fr);    
+  }
+  .card {
+    min-height: 241px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .shop {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

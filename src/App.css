@@ -1,0 +1,35 @@
+@font-face {
+  font-family: 'amazon-ember';
+  src: url('./assets/fonts/Amazon\ Ember.woff2');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'amazon-ember';
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+}
+
+footer {
+  background-color: #232F3E;
+  padding: 6px;
+  line-height: 1;
+  font-size: 0.8125rem;
+  gap: 4px;
+  justify-content: center;
+  font-family: 'inter';
+  color: #fff;
+  display: flex;
+  align-items: center;
+}

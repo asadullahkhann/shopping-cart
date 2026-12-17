@@ -1,0 +1,29 @@
+.home {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+
+.home div {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.home p {
+  position: absolute;
+  color: white;
+  font-size: 1.5rem;
+  padding: 8px;
+  text-align: center;
+  max-width: 184px;
+}
+
+.home img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
